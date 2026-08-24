@@ -1,0 +1,25 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "uset - Unskippable Equipment Tutorials",
+    "description": "Equipping any tool shows a non-skippable 5-second popup explaining how to use a shovel or pickaxe.",
+    "uuid": "85953797-09e3-4385-8bd3-90b9bdca9daa",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "ef6a1b3e-119e-455d-b3d3-0f24c952152a",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.8.0"
+    }
+  ]
+}
