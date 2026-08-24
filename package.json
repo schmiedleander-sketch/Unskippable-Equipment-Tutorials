@@ -1,0 +1,22 @@
+{
+  "name": "uset",
+  "version": "1.0.0",
+  "description": "Unskippable Equipment Tutorials (uset) Minecraft Bedrock Addon",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build:textures": "python3 generate_textures.py"
+  },
+  "keywords": [
+    "minecraft",
+    "bedrock",
+    "addon",
+    "uset",
+    "tutorial"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@minecraft/server": "^2.9.0"
+  }
+}
